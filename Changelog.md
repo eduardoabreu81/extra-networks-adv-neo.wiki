@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/extra-networks-adv-neo/releases).
 
+## v0.1.1 - reForge Support
+
+- **Every Extra Networks tab on reForge (Gradio 6)** - the advanced search now also works in the tabs opened after the page loads (img2img, and txt2img's LoRA tab when it is opened later); Forge Neo is unchanged
+
 ## v0.1.0 - First Release
 
 A search that finds the model you mean, a folder filter that stays a folder filter, and base model chips.
